@@ -24,11 +24,11 @@ jobs:
         with:
           context: ./backend
           push: true
-          tags: faizcodingc/threetierx-backend:latest
+          tags: faizcodingcd/threetierx-backend:latest
 
       - name: Build and Push Frontend
         uses: docker/build-push-action@v6
         with:
           context: ./frontend
           push: true
-          tags: faizcodingc/threetierx-frontend:latest
+          tags: faizcodingcd/threetierx-frontend:latest
